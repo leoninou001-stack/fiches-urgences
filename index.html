@@ -30,17 +30,18 @@ header .back{margin-bottom:2px}
 header{padding-left:max(16px,calc(50% - 434px));padding-right:max(16px,calc(50% - 434px))}header>*{max-width:none;margin-left:0;margin-right:0}
 .v{display:inline-block;background:#fbeca6;color:#1f1614;padding:1px 8px;border:1.5px solid #1f1614;font-weight:750}
 .f span b{font-size:14px}.f span b:not(.v){font-weight:400}
-@media(min-width:1000px){header{padding-left:max(16px,calc(50% - 564px));padding-right:max(16px,calc(50% - 564px))}.m{max-width:1160px}#l{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.m{padding-top:24px}}
+@media(min-width:1000px){header{padding-left:max(16px,calc(50% - 564px));padding-right:max(16px,calc(50% - 564px))}.m{max-width:1160px}.l{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.m{padding-top:24px}}
 #accueil label{display:block;font-weight:600;margin-bottom:6px}
 #q{width:100%;height:52px;font:inherit;font-size:18px;padding:0 14px;border:2px solid #fff;border-radius:0;background:var(--bg);color:var(--ink)}#q:focus-visible{outline:3px solid #fbeca6;outline-offset:2px}
 #n{margin:0 0 10px;font-size:15px}
-#l{list-style:none;padding:0;display:grid;gap:12px}#l li{margin:0;border:1.5px solid var(--line);background:var(--in)}#l li[hidden]{display:none}
+.l{list-style:none;padding:0;display:grid;gap:12px}.l li{margin:0;border:1.5px solid var(--line);background:var(--in)}.l li[hidden]{display:none}
+.gr{border:0;padding:0;margin-bottom:22px}.gr[hidden]{display:none}.gr h2{margin-bottom:10px}
 .f{display:grid;gap:2px;padding:14px;color:inherit;text-decoration:none;background:var(--ora)}.f b{font-size:22px;line-height:1.2;font-weight:750}.f span{font-size:14px}
 .r a{display:block;padding:11px 14px;color:inherit;text-decoration:none;border-top:1px solid var(--line);font-size:15px}.r b{display:block;font-size:16px}.r mark{background:var(--yel);color:inherit;font-weight:600}
 a:focus-visible{outline:3px solid var(--line);outline-offset:-3px}
 </style></head><body>
 <div id="accueil"><header><h1>Fiches urgences</h1><label for="q">Motif, médicament ou mot-clé</label><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></header>
-<div class="m"><p id="n" role="status"></p><ul id="l"><li data-f="choc-hemorragique"><a class="f" href="#choc-hemorragique"><b>Choc hémorragique</b><span>Urgences adultes, déchocage</span><span><b>Validée le 26/12/2026</b></span></a><div class="r"></div></li><li data-f="colique-nephretique"><a class="f" href="#colique-nephretique"><b>Colique néphrétique</b><span>Urgences adultes</span><span><b>Validée le 27/12/2026</b></span></a><div class="r"></div></li><li data-f="lombalgie-aigue"><a class="f" href="#lombalgie-aigue"><b>Lombalgie aiguë</b><span>Urgences adultes</span><span><b>Validée le 26/12/2026</b>, ordonnance le 27/12/2026</span></a><div class="r"></div></li></ul><footer><p>Aide-mémoire personnel d’un soignant, destiné aux professionnels de santé. Il ne remplace ni le protocole du service, ni un avis médical. En cas d’urgence, appeler le 15.</p></footer></div></div>
+<div class="m"><p id="n" role="status"></p><section class="gr"><h2>Par motif</h2><ul class="l"><li data-f="choc-hemorragique"><a class="f" href="#choc-hemorragique"><b>Choc hémorragique</b><span>Urgences adultes, déchocage</span><span><b>Validée le 26/12/2026</b></span></a><div class="r"></div></li><li data-f="colique-nephretique"><a class="f" href="#colique-nephretique"><b>Colique néphrétique</b><span>Urgences adultes</span><span><b>Validée le 27/12/2026</b></span></a><div class="r"></div></li><li data-f="lombalgie-aigue"><a class="f" href="#lombalgie-aigue"><b>Lombalgie aiguë</b><span>Urgences adultes</span><span><b>Validée le 26/12/2026</b>, ordonnance le 27/12/2026</span></a><div class="r"></div></li></ul></section><section class="gr"><h2>Thérapeutique</h2><ul class="l"><li data-f="anticoagulants"><a class="f" href="#anticoagulants"><b>Anticoagulants</b><span>Thérapeutique</span><span><b>Validée le 27/12/2026</b></span></a><div class="r"></div></li></ul></section><footer><p>Aide-mémoire personnel d’un soignant, destiné aux professionnels de santé. Il ne remplace ni le protocole du service, ni un avis médical. En cas d’urgence, appeler le 15.</p></footer></div></div>
 <article id="choc-hemorragique" data-k="hémorragie saignement hypovolémie polytraumatisé trauma transfusion HPP délivrance exacyl noradrénaline déchoc">
 <header><a class="back" href="#accueil">Toutes les fiches</a><p>Urgences adultes, déchocage</p><h1>Choc hémorragique</h1><p><b>Validée le 26/12/2026</b></p></header>
 <nav aria-label="Étapes"><a href="#accueil">Fiches</a><a href="#choc-hemorragique-actions">Actions</a><a href="#choc-hemorragique-txa">Tranexamique</a><a href="#choc-hemorragique-cibles">Cibles</a></nav>
@@ -165,6 +166,93 @@ a:focus-visible{outline:3px solid var(--line);outline-offset:-3px}
 <footer><p><b>Sources de la fiche :</b> <a href="https://www.urofrance.org/wp-content/uploads/2022/11/20221114_Reco-CLAFU_argumentaire_FINALE.pdf">AFU, comité lithiase 2022</a>, <a href="https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Urolithiasis-2026.pdf">EAU 2026</a>, <a href="https://www.urofrance.org/recommandation/actualisation-2008-de-la-8e-conference-de-consensus-de-la-societe-francophone-durgences-medicales-de-1999-prise-en-charge-des-coliques-nephretiques-de-ladulte-dans-les-services-daccueil-et-d/">SFMU, actualisation 2008</a>, <a href="https://www.urofrance.org/wp-content/uploads/2024/04/265-Lithiase-urinaire-%E2%80%94-LiSA.pdf">fiche LiSA 2024</a>, SPILF 2026 <a href="https://recospilf.infectiologie.com/pathologie/urinaires/pyelonephrite-aigue/">femme</a> et <a href="https://www.infectiologie.com/UserFiles/File/spilf/recos/ium-reco-spilf-2026.pdf">homme</a>, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=62719935">notice officielle du kétoprofène IV</a>, <a href="https://www.has-sante.fr/upload/docs/application/pdf/2022-03/traitement_antalgique_opioide_de_la_douleur_aigue_chez_les_patients_sans_consommation_dopioides_en_cours_-_fiche.pdf">HAS, opioïdes 2022</a>, <a href="https://ansm.sante.fr/dossiers-thematiques/le-paracetamol/impression/520">ANSM, paracétamol</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10960745/">étude sur la durée de la tamsulosine</a>.</p>
 <p><b>Délai d’imagerie :</b> <a href="https://www.vidal.fr/recommandations/1836/colique_nephretique/prise_en_charge">VIDAL Recos 2019</a> et SFMU 2008.</p><p><b>Sources de l’ordonnance :</b> SFMU 2008, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=63586338">notice officielle du kétoprofène LP 100 mg</a>, <a href="https://www.vidal.fr/actualites/29895-inhibiteurs-de-la-pompe-a-protons-ipp-des-supports-pour-les-prescrire-mieux-et-moins.html">IPP et AINS</a>, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=61662050">notice officielle de l’ésoméprazole 20 mg</a>. Paracétamol et tamsulosine : sources ci-dessus.</p><p><b>Hors notice :</b> la colique néphrétique figure dans les indications du kétoprofène IV, pas dans celles du comprimé.</p><p><b>Sans source précise :</b> la dose du premier jour après kétoprofène IV, les signes cliniques, la liste des diagnostics à éliminer, l’échographie au lit, les βhCG, l’ECG et le risque d’hypotension sous tamsulosine.</p><p>Le protocole de ton service prime.</p></footer>
 </div></article>
+<article id="anticoagulants" data-k="anticoagulant AVK AOD NACO héparine HNF HBPM INR antidote réversion antagonisation hémorragie previscan coumadine sintrom eliquis xarelto lixiana pradaxa lovenox innohep arixtra praxbind kanokad ccp pccp">
+<header><a class="back" href="#accueil">Toutes les fiches</a><p>Thérapeutique</p><h1>Anticoagulants</h1><p><b>Validée le 27/12/2026</b></p></header>
+<nav aria-label="Étapes"><a href="#accueil">Fiches</a><a href="#anticoagulants-saignement">Saignement</a><a href="#anticoagulants-inr">INR</a><a href="#anticoagulants-geste">Geste</a><a href="#anticoagulants-doses">Doses</a></nav>
+<div class="m">
+<section style="background:var(--yel)"><h2 id="anticoagulants-b1">Quatre questions avant toute décision</h2>
+<ul><li><b>Quelle molécule, quelle dose ?</b> Surveillance et antidote en dépendent.</li><li><b>Heure de la dernière prise :</b> l’anticoagulant est-il encore actif ?</li><li><b>Pourquoi est-il anticoagulé ?</b> Une valve mécanique ou une embolie de moins de 3 mois n’ont pas le même risque thrombotique qu’une FA.</li><li><b>Fonction rénale :</b> clairance de la créatinine, surtout sous dabigatran et HBPM.</li></ul>
+<p style="margin-top:10px"><b>Bilan :</b> NFS-plaquettes, groupe-RAI, TP-INR, TCA, fibrinogène, créatinine. Dosage spécifique de l’AOD si saignement grave ou geste urgent.</p>
+<p><b>Un INR ou un TCA normal n’élimine pas un AOD actif :</b> seul le dosage spécifique le fait.</p></section>
+<div class="a"></div>
+<section id="anticoagulants-saignement" style="background:var(--ora)"><h2 id="anticoagulants-b2">Saignement grave : arrêter et antagoniser</h2>
+<p><b>Grave si</b> instabilité hémodynamique, transfusion nécessaire ou localisation critique : intracrânienne, rachidienne, oculaire, péricardique, rétropéritonéale, syndrome des loges.</p>
+<p><b>Ne pas attendre la biologie pour antagoniser.</b></p>
+<div class="g t">
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b3">AVK</h3><p class="d">CCP 25 UI/kg IV (1 mL/kg)<small>+ vitamine K 10 mg IV lente</small></p><p>Objectif INR &lt; 1,5, contrôle 30 min après le CCP.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b4">Dabigatran</h3><p class="d">Idarucizumab 5 g IV<small>2 flacons de 2,5 g</small></p><p>Si indisponible : CCP 25 à 50 UI/kg, 50 UI/kg si hémorragie intracrânienne ou choc. Dialysable.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b5">Apixaban, rivaroxaban, edoxaban</h3><p class="d">CCP 25 à 50 UI/kg<small>50 UI/kg si hémorragie intracrânienne ou choc</small></p><p>Doser l’AOD avant si possible, sans retarder le traitement.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b6">HNF</h3><p class="d">Protamine 1 mg pour 100 UI<small>d’héparine reçue dans les 2 à 3 dernières heures</small></p><p>Injection lente, sur 10 min : risque d’hypotension et d’anaphylaxie.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b7">HBPM</h3><p class="d">Protamine 1 mg pour 100 UI anti-Xa<small>de la dernière injection, si moins de 8 h</small></p><p><b>Énoxaparine, entre 8 et 12 h :</b> 0,5 mg pour 100 UI.</p><p>Neutralisation partielle. 50 % de la dose si une seconde injection est nécessaire.</p><p>L’algorithme SFMU/SFAR 2024 retient 0,5 mg pour 100 UI dès les 8 premières heures pour l’énoxaparine.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b8">Fondaparinux</h3><p class="d">Pas d’antidote</p><p>CCP ou facteur VIIa à discuter avec l’hémostase.</p></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="anticoagulants-b9">Dans tous les cas</h3><ul><li>Traiter la cause : endoscopie, chirurgie, embolisation.</li><li>Transfuser si besoin. Corriger fibrinogène, calcium et température.</li><li>Acide tranexamique 1 g IV selon le contexte, par exemple en traumatologie.</li><li>Appeler l’hématologue ou le référent hémostase.</li></ul></div></section>
+<div class="a"></div>
+<section id="anticoagulants-inr" style="background:var(--ora)"><h2 id="anticoagulants-b10">Surdosage en AVK sans saignement grave</h2>
+<p>Corriger l’INR progressivement, <b>sans CCP</b> : risque de thrombose. Cible habituelle 2 à 3. Pour une valve mécanique : 2,5 à 3,5, parfois 3 à 4,5 en position mitrale.</p>
+<h3 id="anticoagulants-b11" style="margin-top:12px">Cible 2,5 (2 à 3)</h3>
+<div class="g u">
+<div class="c" style="background:var(--gre)"><h3 id="anticoagulants-b12">INR &lt; 4</h3><p>Pas de saut de prise. Adapter la dose.</p></div>
+<div class="c" style="background:var(--gre)"><h3 id="anticoagulants-b13">INR 4 à 6</h3><p>Sauter une prise. Adapter la dose.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b14">INR 6 à 10</h3><p>Arrêter l’AVK.</p><p class="d">Vitamine K 1 à 2 mg per os<small>SFMU/SFAR 2024 : 2 mg</small></p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b15">INR &gt; 10</h3><p>Arrêter l’AVK. Avis spécialisé.</p><p class="d">Vitamine K 5 mg per os</p></div>
+</div>
+<div class="c" style="margin-top:12px"><h3 id="anticoagulants-b16">Cible ≥ 3 (certaines valves mécaniques)</h3><ul><li><b>INR &lt; 6 :</b> pas de saut de prise, adapter la dose.</li><li><b>INR 6 à 10 :</b> sauter une prise, sans vitamine K. Avis spécialisé.</li><li><b>INR &gt; 10 :</b> arrêter l’AVK, <b>vitamine K 2 mg per os</b>. Avis spécialisé.</li></ul></div>
+<p style="margin-top:12px"><b>Contrôler l’INR le lendemain</b> et chercher la cause : interaction (antibiotiques, amiodarone), erreur de prise, infection, dénutrition.</p></section>
+<div class="a"></div>
+<section id="anticoagulants-geste" style="background:var(--ora)"><h2 id="anticoagulants-b17">Chirurgie ou geste urgent</h2>
+<p>Décider selon le dosage de l’anticoagulant et le délai avant le geste.</p>
+<div class="g u">
+<div class="c"><h3 id="anticoagulants-b18">AVK</h3><p>Le geste ne peut pas attendre :</p><p class="d">CCP 25 UI/kg + vitamine K 5 mg<small>vitamine K IV ou per os</small></p><p>Sinon vitamine K seule, qui agit en 6 à 24 h. Objectif INR &lt; 1,5, ou ≤ 1,2 en neurochirurgie.</p></div>
+<div class="c"><h3 id="anticoagulants-b19">Héparines</h3><p><b>HNF :</b> avant un geste à risque hémorragique, arrêt 6 h avant si IV, 12 h avant si SC. Protamine si urgence immédiate.</p><p><b>HBPM :</b> dernière injection au moins 24 h avant un geste à risque hémorragique.</p></div>
+</div>
+<h3 id="anticoagulants-b20" style="margin-top:14px">AOD : dosage plasmatique spécifique en urgence</h3>
+<p>Seuil : <b>50 ng/mL</b>, abaissé à <b>30 ng/mL</b> en neurochirurgie et pour les gestes neuraxiaux. Geste à faible risque : ni dosage ni arrêt.</p>
+<div class="g t">
+<div class="c" style="background:var(--gre)"><h3 id="anticoagulants-b21">Sous le seuil</h3><p>Geste possible, sans antagoniser.</p></div>
+<div class="c" style="background:var(--yel)"><h3 id="anticoagulants-b22">Au-dessus, le geste peut attendre</h3><p>Attendre et redoser au moins 12 h plus tard.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b23">Au-dessus, geste non différable</h3><p><b>Dabigatran :</b> idarucizumab 5 g IV.</p><p><b>Anti-Xa, neurochirurgie :</b> CCP 50 UI/kg avant le geste.</p><p><b>Anti-Xa, autre geste :</b> CCP 25 UI/kg si saignement anormal pendant le geste, renouvelable une fois.</p><p>Geste neuraxial déconseillé, même après CCP.</p></div>
+</div>
+<p style="margin-top:12px"><b>Sans dosage :</b> heure de la dernière prise et clairance. Un AOD est en général éliminé après 24 à 48 h, davantage sous dabigatran en cas d’insuffisance rénale.</p></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="anticoagulants-b24">Cas particuliers et pièges</h2>
+<div class="g u">
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b25">Traumatisme crânien</h3><p><b>Scanner cérébral systématique</b>, même si le patient va bien, idéalement dans l’heure.</p><p>Prévoir un scanner de contrôle. Si le premier est normal, surveillance à discuter selon le protocole local.</p></div>
+<div class="c" style="background:var(--ros)"><h3 id="anticoagulants-b26">AVC hémorragique</h3><p><b>Antagonisation immédiate.</b> Objectif PAS autour de 140 mmHg.</p></div>
+<div class="c" style="background:var(--blu)"><h3 id="anticoagulants-b27">AVC ischémique</h3><p><b>AVK :</b> pas de thrombolyse si INR &gt; 1,7.</p><p><b>AOD pris dans les 48 h :</b> thrombolyse possible si dosage &lt; 50 ng/mL, à discuter de 50 à 100, contre-indiquée si ≥ 100 ou sans dosage. Dabigatran : idarucizumab à discuter.</p><p>La thrombectomie reste possible dans tous les cas.</p></div>
+<div class="c" style="background:var(--blu)"><h3 id="anticoagulants-b28">Valve mécanique</h3><p><b>Jamais d’AOD.</b> Sans saignement grave, discuter toute antagonisation avec le cardiologue.</p></div>
+<div class="c"><h3 id="anticoagulants-b29">Interactions fréquentes</h3><p>Antibiotiques, amiodarone et antifongiques augmentent l’INR. AINS et antiagrégants augmentent le risque de saignement.</p></div>
+<div class="c"><h3 id="anticoagulants-b30">Insuffisance rénale aiguë</h3><p>Sous AOD ou HBPM : risque d’accumulation, penser à doser.</p></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="anticoagulants-b31">Reprendre l’anticoagulant après un saignement</h3><p>Décision collégiale, selon le site du saignement et le risque thrombotique. À titre indicatif, <b>entre J2 et J7</b>. Après une hémorragie intracrânienne, attendre <b>au moins 4 semaines</b>, sauf risque thrombotique élevé.</p></div></section>
+<div class="a"></div>
+<section id="anticoagulants-doses" style="background:var(--bg)"><h2 id="anticoagulants-b32">Posologies usuelles</h2>
+<p><b>Vérifier la clairance avant de prescrire.</b> MTEV : thrombose veineuse profonde ou embolie pulmonaire.</p>
+<div class="g u">
+<div class="c"><h3 id="anticoagulants-b33">Apixaban</h3><p><b>FA :</b> 5 mg × 2/j</p><p><b>MTEV :</b> 10 mg × 2/j pendant 7 jours, puis 5 mg × 2/j</p><p><b>Adapter, FA :</b> 2,5 mg × 2/j si au moins 2 critères : âge ≥ 80 ans, poids ≤ 60 kg, créatinine ≥ 133 µmol/L</p></div>
+<div class="c"><h3 id="anticoagulants-b34">Rivaroxaban</h3><p><b>FA :</b> 20 mg × 1/j, au repas</p><p><b>MTEV :</b> 15 mg × 2/j pendant 21 jours, puis 20 mg × 1/j</p><p><b>Adapter, FA :</b> 15 mg × 1/j si clairance 15 à 49 mL/min</p></div>
+<div class="c"><h3 id="anticoagulants-b35">Edoxaban</h3><p><b>FA :</b> 60 mg × 1/j</p><p><b>MTEV :</b> 60 mg × 1/j après 5 jours d’anticoagulant injectable</p><p><b>Adapter :</b> 30 mg × 1/j si clairance 15 à 50 mL/min, poids ≤ 60 kg ou certains inhibiteurs de la P-gp</p></div>
+<div class="c"><h3 id="anticoagulants-b36">Dabigatran</h3><p><b>FA :</b> 150 mg × 2/j</p><p><b>MTEV :</b> 150 mg × 2/j après 5 jours d’anticoagulant injectable</p><p><b>Adapter :</b> 110 mg × 2/j si ≥ 80 ans ou vérapamil. Contre-indiqué si clairance &lt; 30 mL/min</p></div>
+<div class="c"><h3 id="anticoagulants-b37">Énoxaparine</h3><p><b>FA, relais :</b> 100 UI/kg × 2/j SC</p><p><b>MTEV :</b> 100 UI/kg (1 mg/kg) × 2/j SC</p><p><b>Prévention :</b> 4 000 UI × 1/j</p><p><b>Clairance 15 à 30 mL/min :</b> curatif 100 UI/kg × 1/j, prévention 2 000 UI × 1/j. L’HNF reste une option.</p><p><b>Clairance &lt; 15 mL/min :</b> non recommandée.</p></div>
+<div class="c"><h3 id="anticoagulants-b38">Tinzaparine</h3><p><b>MTEV :</b> 175 UI/kg × 1/j SC</p><p><b>Rein :</b> éviter si clairance &lt; 30 mL/min</p></div>
+<div class="c"><h3 id="anticoagulants-b39">HNF IV</h3><p><b>MTEV :</b> bolus 80 UI/kg puis 18 UI/kg/h</p><p><b>SCA, valve :</b> selon le contexte</p><p><b>Adapter</b> au TCA ou à l’anti-Xa (0,3 à 0,7 UI/mL). Choix de référence si clairance &lt; 30 mL/min ou geste possible</p></div>
+<div class="c"><h3 id="anticoagulants-b40">Fondaparinux</h3><p><b>MTEV :</b> 7,5 mg × 1/j SC. 5 mg si &lt; 50 kg, 10 mg si &gt; 100 kg</p><p><b>Prévention :</b> 2,5 mg × 1/j</p><p><b>Rein :</b> curatif contre-indiqué si clairance &lt; 30 mL/min</p></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="anticoagulants-b41">AVK (warfarine)</h3><p>INR cible 2 à 3. Débuter souvent à 5 mg/j, moins chez le sujet âgé. INR à J3-J4.</p><p><b>MTEV :</b> débuter en même temps que l’héparine. Arrêter l’héparine après <b>au moins 5 jours</b> de chevauchement et 2 INR dans la cible à 24 h d’intervalle.</p><p>Ne plus débuter un traitement par fluindione.</p></div></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="anticoagulants-b42">Reconnaître la molécule</h2>
+<div class="g t">
+<div class="c"><h3 id="anticoagulants-b43">AVK</h3><p>Warfarine (Coumadine), fluindione (Previscan), acénocoumarol (Sintrom)</p><p><b>Suivi :</b> INR<br><b>Demi-vie :</b> longue, 36 à 40 h pour la warfarine<br><b>Antidote :</b> vitamine K + CCP</p></div>
+<div class="c"><h3 id="anticoagulants-b44">Anti-IIa direct</h3><p>Dabigatran (Pradaxa)</p><p><b>Suivi :</b> dosage spécifique, TCA et TT allongés<br><b>Demi-vie :</b> 12 à 17 h, plus si insuffisance rénale (élimination rénale à 80 %)<br><b>Antidote :</b> idarucizumab (Praxbind)</p></div>
+<div class="c"><h3 id="anticoagulants-b45">Anti-Xa directs</h3><p>Apixaban (Eliquis), rivaroxaban (Xarelto), edoxaban (Lixiana)</p><p><b>Suivi :</b> activité anti-Xa calibrée<br><b>Demi-vie :</b> 8 à 15 h<br><b>Antidote :</b> pas d’antidote spécifique disponible, CCP</p></div>
+<div class="c"><h3 id="anticoagulants-b46">HNF</h3><p>Héparine sodique IV, calciparine SC</p><p><b>Suivi :</b> TCA ou anti-Xa<br><b>Demi-vie :</b> 1 à 2 h en IV<br><b>Antidote :</b> protamine, neutralisation complète</p></div>
+<div class="c"><h3 id="anticoagulants-b47">HBPM</h3><p>Énoxaparine (Lovenox), tinzaparine (Innohep)</p><p><b>Suivi :</b> anti-Xa si besoin<br><b>Demi-vie :</b> 4 à 6 h, plus si insuffisance rénale<br><b>Antidote :</b> protamine, neutralisation partielle</p></div>
+<div class="c"><h3 id="anticoagulants-b48">Fondaparinux</h3><p>Arixtra</p><p><b>Suivi :</b> anti-Xa spécifique<br><b>Demi-vie :</b> 17 à 21 h<br><b>Antidote :</b> aucun</p></div>
+</div></section>
+<footer><p><b>Sources de la fiche :</b> <a href="https://sfmu.org/upload/consensus/RFE2024_Anticoagulation_contexte_urgence.pdf">SFMU, SFAR, GIHP, SFTH 2024, anticoagulation en urgence</a> et <a href="https://static1.squarespace.com/static/65eec7484b9a291e3166dc26/t/660928294de61644dc05807f/1711876138740/2024_RFE_Algo.pdf">ses algorithmes</a>, <a href="https://has-sante.fr/upload/docs/application/pdf/2008-09/surdosage_en_avk_situations_a_risque_et_accidents_hemorragiques_-_recommandations_v2.pdf">HAS 2008, surdosage en AVK</a>, <a href="https://www.sfmu.org/upload/consensus/RPP-TCL-2022.pdf">SFMU 2022, traumatisme crânien léger</a>, <a href="https://cep.splf.fr/wp-content/uploads/2023/07/ITEM_226_MALADIE_THROMBO-EMBOLIQUE_VEINEUSE_2023.pdf">Collège de pneumologie 2023, MTEV</a>, <a href="https://www.vidal.fr/recommandations/1511/avk_traitement_par/prise_en_charge/">VIDAL Recos, AVK</a>, <a href="https://www.vidal.fr/actualites/21634-lovenox-enoxaparine-sodique-harmonisation-europeenne-des-unites-de-dosage-et-des-conditions-d-utilisation.html">énoxaparine et rein</a>, <a href="https://www.vidal.fr/medicaments/lovenox-10-000-ui-100-mg-1-ml-sol-inj-en-seringue-preremplie-10308.html">énoxaparine et protamine</a>, <a href="https://www.vidal.fr/medicaments/innohep-4500-ui-anti-xa-0-45-ml-sol-inj-en-seringue-preremplie-8672.html">tinzaparine</a>, <a href="https://www.ema.europa.eu/fr/documents/product-information/lixiana-epar-product-information_fr.pdf">notice européenne de l’edoxaban</a>, <a href="https://www.cbip.be/wp-content/uploads/2026/06/Anticoagulants-oraux-directs-1.pdf">CBIP 2026, posologies des AOD</a>.</p>
+<p><b>Sans source précise :</b> bolus et débit de l’HNF, doses de fondaparinux, dose de tinzaparine, dose de départ de la warfarine, demi-vies hors AOD, objectif de PAS dans l’AVC hémorragique, contre-indication du dabigatran selon la clairance, interactions.</p>
+<p>Le protocole de ton service prime.</p></footer>
+</div></article>
 
 <script>{
 const $=i=>document.getElementById(i),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u00a0\u202f]/g,' ').replace(/’/g,"'").toLowerCase();
@@ -178,8 +266,9 @@ const idx=arts.map(a=>({id:a.id,all:norm(a.querySelector('h1').textContent+' '+a
 const cut=(t,w)=>{const p=norm(t).indexOf(w);if(p<0)return esc(t.slice(0,90))+(t.length>90?'…':'');const a=p<35?0:t.lastIndexOf(' ',p-25)+1,b=Math.min(t.length,p+w.length+65);
  return(a?'…':'')+esc(t.slice(a,p))+'<mark>'+esc(t.slice(p,p+w.length))+'</mark>'+esc(t.slice(p+w.length,b))+(b<t.length?'…':'')};
 function find(){const v=norm(q.value).trim(),ws=v.split(/\s+/).filter(Boolean);let n=0;
- for(const li of $('l').children){const f=idx.find(x=>x.id===li.dataset.f),ok=ws.every(w=>f.all.includes(w));li.hidden=!ok;n+=ok;
+ for(const li of home.querySelectorAll('li[data-f]')){const f=idx.find(x=>x.id===li.dataset.f),ok=ws.every(w=>f.all.includes(w));li.hidden=!ok;n+=ok;
   li.lastElementChild.innerHTML=ok&&v.length>1?f.blocs.filter(b=>ws.every(w=>norm(b.h+' '+b.t).includes(w))).slice(0,5).map(b=>`<a href="#${b.id}"><b>${esc(b.h)}</b>${cut(b.t,ws.find(w=>norm(b.t).includes(w))||'\0')}</a>`).join(''):''}
+ for(const s of home.querySelectorAll('.gr'))s.hidden=!s.querySelector('li:not([hidden])');
  $('n').textContent=v?(n?n+(n>1?' fiches trouvées':' fiche trouvée'):'Aucune fiche ne contient « '+q.value.trim()+' ».'):n+' fiches';
  try{sessionStorage.setItem('fiches-q',q.value)}catch{}}
 let pos=0;
