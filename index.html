@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Fiches urgences</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1f1614;--red:#8c3b36;--line:#b8674a;
+--yel:#fbeca6;--ora:#efcba2;--in:#fffaf4;--gre:#e1eedb;--blu:#e3ebf6;--ros:#f4dfd6}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1413;--ink:#f6ebe6;--line:#c98468;--yel:#4b400f;--ora:#5a3a1c;--in:#2a1d18;--gre:#22391f;--blu:#1d3049;--ros:#472a22;}}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Archivo,Arial,sans-serif}
+header{background:var(--red);color:#fff;padding:18px 16px 16px}header>*,.m{max-width:900px;margin-inline:auto}
+header p{margin:0;font-size:14px}h1{font-size:34px;line-height:1.05;margin-block:4px 10px;font-weight:750}
+nav{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:center}
+nav a{flex:0 1 220px;min-height:48px;display:grid;place-items:center;color:inherit;font-weight:600;font-size:15px;text-decoration:none}
+a:focus-visible{outline:3px solid var(--line);outline-offset:-3px}
+.m{padding:16px 16px 40px}section,.c{border:1.5px solid var(--line);padding:14px}
+h2{font-size:20px;line-height:1.2;margin:0 0 8px}h3{font-size:18px;margin:0 0 6px}p{margin:0 0 8px}ul{margin:0;padding-left:18px}li{margin-bottom:5px}:is(p,ul):last-child{margin-bottom:0}
+.a{height:26px;width:2px;background:var(--line);margin:auto;position:relative}.a::after{content:"";position:absolute;bottom:0;left:-5px;border:6px solid transparent;border-top:9px solid var(--line);border-bottom:0}
+.g{display:grid;gap:10px;margin-top:12px}.c{background:var(--in)}
+.d{font-size:21px;line-height:1.25;font-weight:750;margin-block:8px}.d small{display:block;font-size:15px;font-weight:400}
+footer{margin-top:22px;font-size:14px}footer a{color:inherit}
+@media(min-width:680px){.t{grid-template-columns:repeat(3,1fr)}.u{grid-template-columns:1fr 1fr}}
+
+.back{color:#fff;display:flex;align-items:center;min-height:44px;margin-top:-10px;font-weight:600;font-size:15px}.back::before{content:"";width:9px;height:9px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(45deg);margin:0 8px 0 3px}
+nav a{flex:1 1 auto;padding:0 4px;font-size:clamp(13px,3.9vw,15px)}
+header .back{margin-bottom:2px}
+.js article,.js #accueil[hidden]{display:none}.js article.on{display:block}
+:is(h2,h3,section){scroll-margin-top:64px}
+header{padding-left:max(16px,calc(50% - 434px));padding-right:max(16px,calc(50% - 434px))}header>*{max-width:none;margin-left:0;margin-right:0}
+.v{display:inline-block;background:#fbeca6;color:#1f1614;padding:1px 8px;border:1.5px solid #1f1614;font-weight:750}
+.f span b{font-size:14px}.f span b:not(.v){font-weight:400}
+@media(min-width:1000px){header{padding-left:max(16px,calc(50% - 564px));padding-right:max(16px,calc(50% - 564px))}.m{max-width:1160px}#l{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.m{padding-top:24px}}
+#accueil label{display:block;font-weight:600;margin-bottom:6px}
+#q{width:100%;height:52px;font:inherit;font-size:18px;padding:0 14px;border:2px solid #fff;border-radius:0;background:var(--bg);color:var(--ink)}#q:focus-visible{outline:3px solid #fbeca6;outline-offset:2px}
+#n{margin:0 0 10px;font-size:15px}
+#l{list-style:none;padding:0;display:grid;gap:12px}#l li{margin:0;border:1.5px solid var(--line);background:var(--in)}#l li[hidden]{display:none}
+.f{display:grid;gap:2px;padding:14px;color:inherit;text-decoration:none;background:var(--ora)}.f b{font-size:22px;line-height:1.2;font-weight:750}.f span{font-size:14px}
+.r a{display:block;padding:11px 14px;color:inherit;text-decoration:none;border-top:1px solid var(--line);font-size:15px}.r b{display:block;font-size:16px}.r mark{background:var(--yel);color:inherit;font-weight:600}
+a:focus-visible{outline:3px solid var(--line);outline-offset:-3px}
+</style></head><body>
+<div id="accueil"><header><h1>Fiches urgences</h1><label for="q">Motif, médicament ou mot-clé</label><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></header>
+<div class="m"><p id="n" role="status"></p><ul id="l"><li data-f="choc-hemorragique"><a class="f" href="#choc-hemorragique"><b>Choc hémorragique</b><span>Urgences adultes, déchocage</span><span><b>Validée le 26/12/2026</b></span></a><div class="r"></div></li><li data-f="colique-nephretique"><a class="f" href="#colique-nephretique"><b>Colique néphrétique</b><span>Urgences adultes</span><span><b class="v">À valider</b></span></a><div class="r"></div></li><li data-f="lombalgie-aigue"><a class="f" href="#lombalgie-aigue"><b>Lombalgie aiguë</b><span>Urgences adultes</span><span><b>Validée le 26/12/2026</b> <b class="v">Ordonnance à valider</b></span></a><div class="r"></div></li></ul><footer><p>Aide-mémoire personnel d’un soignant, destiné aux professionnels de santé. Il ne remplace ni le protocole du service, ni un avis médical. En cas d’urgence, appeler le 15.</p></footer></div></div>
+<article id="choc-hemorragique" data-k="hémorragie saignement hypovolémie polytraumatisé trauma transfusion HPP délivrance exacyl noradrénaline déchoc">
+<header><a class="back" href="#accueil">Toutes les fiches</a><p>Urgences adultes, déchocage</p><h1>Choc hémorragique</h1><p><b>Validée le 26/12/2026</b></p></header>
+<nav aria-label="Étapes"><a href="#accueil">Fiches</a><a href="#choc-hemorragique-actions">Actions</a><a href="#choc-hemorragique-txa">Tranexamique</a><a href="#choc-hemorragique-cibles">Cibles</a></nav>
+<div class="m">
+<section style="background:var(--yel)"><h2 id="choc-hemorragique-b1">Reconnaître le choc et déclencher l’alerte</h2>
+<p>Saignement suspecté avec confusion, marbrures, extrémités froides, recoloration lente ou tachycardie. Une PA ou une Hb initialement normale reste possible.</p>
+<p><b>Appeler le senior, la réanimation, l’équipe d’hémostase et le dépôt de sang.</b></p></section>
+<div class="a"></div>
+<section id="choc-hemorragique-actions" style="background:var(--ora)"><h2 id="choc-hemorragique-b2">Déchocage : trois actions à mener en parallèle</h2>
+<p>Évaluer les voies aériennes et la ventilation. Oxygène selon l’oxygénation. Scope, PA rapprochée, température, 2 voies veineuses périphériques de gros calibre.</p>
+<div class="g t">
+<div class="c"><h3 id="choc-hemorragique-b3">Contrôler la source</h3><ul><li>Compression directe.</li><li>Garrot si hémorragie de membre incontrôlée, noter l’heure.</li><li>Ceinture aux grands trochanters si fracture pelvienne suspectée.</li><li>Échographie ciblée au lit.</li><li>Si instabilité persistante, prioriser le geste : bloc, embolisation, endoscopie ou hémostase obstétricale.</li></ul></div>
+<div class="c"><h3 id="choc-hemorragique-b4">Transfuser tôt</h3><ul><li>Activer le protocole d’hémorragie massive. CGR d’urgence.</li></ul><p class="d">1 plasma pour 1 à 2 CGR<small>si stratégie par plasma</small></p><ul><li>Adapter ensuite plaquettes, plasma et fibrinogène au bilan.</li><li>Limiter les cristalloïdes isotoniques en attendant le sang.</li><li>Réchauffer le patient et les perfusions.</li></ul></div>
+<div class="c"><h3 id="choc-hemorragique-b5">Corriger la coagulation</h3><ul><li>Prélever groupage, RAI, NFS, TP/TCA, fibrinogène, gaz du sang, lactate et calcium ionisé.</li><li>Identifier et antagoniser un anticoagulant selon la molécule.</li></ul><p class="d">Fibrinogène 3–4 g IV, puis redoser<small>Trauma, si fibrinogène ≤ 1,5 g/L ou déficit viscoélastique</small></p><p class="d">Calcium ionisé 1,1–1,3 mmol/L<small>cible</small></p></div>
+</div></section>
+<div class="a"></div>
+<section id="choc-hemorragique-txa" style="background:var(--ora)"><h2 id="choc-hemorragique-b6">Acide tranexamique : quelle est la cause du saignement ?</h2>
+<div class="g u">
+<div class="c" style="background:var(--gre)"><h3 id="choc-hemorragique-b7">Traumatisme hémorragique</h3><p>Saignement majeur ou risque élevé : dès que possible, <b>dans les 3 h du traumatisme</b>.</p><p class="d">1 g IV en 10 min, puis 1 g IV sur 8 h</p></div>
+<div class="c" style="background:var(--blu)"><h3 id="choc-hemorragique-b8">Hémorragie du post-partum</h3><p>Commencer <b>dans les 3 h de la naissance</b>.</p><p class="d">1 g IV en 10 min</p><p>Répéter 1 g si le saignement persiste après 30 min ou reprend dans les 24 h. Activer la filière obstétricale.</p></div>
+</div><div class="c" style="margin-top:10px"><h3 id="choc-hemorragique-b9">Hémorragie digestive</h3><p><b>Pas de tranexamique en routine.</b> Organiser l’hémostase endoscopique.</p></div></section>
+<div class="a"></div>
+<section id="choc-hemorragique-cibles" style="background:var(--ros)"><h2 id="choc-hemorragique-b10">La perfusion s’améliore-t-elle ?</h2>
+<p>Réévaluer après chaque intervention : saignement, vigilance, recoloration, PA, température, diurèse. Suivre lactate, Hb, plaquettes, fibrinogène et calcium ionisé.</p>
+<div class="c" style="margin-top:10px"><p class="d" style="margin-top:0">Noradrénaline si PAS &lt; 80 mmHg malgré le remplissage<small>possible sur une voie périphérique dédiée en attendant la voie centrale</small></p></div>
+<h3 id="choc-hemorragique-b11" style="margin-top:12px">Traumatisme avant hémostase</h3>
+<div class="g u"><div class="c"><p class="d" style="margin-top:0">PAS 80–90 mmHg<small>en l’absence de lésion cérébrale ou médullaire</small></p></div><div class="c"><p class="d" style="margin-top:0">PAM ≥ 80 mmHg<small>si traumatisme crânien grave</small></p></div></div>
+<h3 id="choc-hemorragique-b12" style="margin-top:14px">Objectifs transfusionnels</h3>
+<div class="g u"><div class="c"><p class="d" style="margin-top:0">Hb 7 à 9 g/dL</p></div><div class="c"><p class="d" style="margin-top:0">Plaquettes &gt; 50 G/L<small>100 G/L si traumatisme crânien ou saignement persistant</small></p></div></div></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="choc-hemorragique-b13">Si le choc persiste</h2><p>Rechercher un saignement non contrôlé ou une deuxième source. Réévaluer immédiatement l’hémostase et adapter la transfusion avec l’équipe.</p></section>
+<footer><p><b>Sources de la fiche :</b> <a href="https://portailvasculaire.fr/sites/default/files/docs/2015_reanimation_choc_hemorragique_sfar.pdf">SFAR/SFMU 2015</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/">European trauma guideline 2023</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK619233/">OMS post-partum 2025</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7306161">HALT-IT 2020</a>.</p><p>Le protocole de ton service prime.</p></footer>
+</div></article>
+<article id="lombalgie-aigue" data-k="ordonnance lumbago mal de dos dorsalgie sciatique lombosciatique cruralgie rachis spondylodiscite AAA antalgique">
+<header><a class="back" href="#accueil">Toutes les fiches</a><p>Urgences adultes</p><h1>Lombalgie aiguë</h1><p><b>Validée le 26/12/2026</b> <b class="v">Ordonnance à valider</b></p></header>
+<nav aria-label="Étapes"><a href="#accueil">Fiches</a><a href="#lombalgie-aigue-urgences">Urgences</a><a href="#lombalgie-aigue-imagerie">Imagerie</a><a href="#lombalgie-aigue-antalgie">Antalgie</a><a href="#lombalgie-aigue-ordonnance">Ordo</a></nav>
+<div class="m">
+<section style="background:var(--yel)"><h2 id="lombalgie-aigue-b1">Chercher d’abord une cause grave</h2>
+<p>Constantes avec température, EVA. Force musculaire des deux membres inférieurs, réflexes, <b>sensibilité périnéale, troubles urinaires, anaux ou sexuels</b>. Palpation de l’abdomen et des pouls.</p>
+<p><b>Appeler le senior dès qu’une des urgences ci-dessous est suspectée.</b></p></section>
+<div class="a"></div>
+<section id="lombalgie-aigue-urgences" style="background:var(--ora)"><h2 id="lombalgie-aigue-b2">Trois urgences à éliminer</h2>
+<div class="g t">
+<div class="c"><h3 id="lombalgie-aigue-b3">Compression neurologique</h3><ul><li>Queue de cheval : anesthésie en selle, rétention ou incontinence, trouble anal ou sexuel, déficit des deux jambes.</li></ul><p class="d">Déficit moteur ≤ 3/5<small>sciatique paralysante</small></p><p class="d">IRM en urgence, dans les 4 h<small>de la demande, si queue de cheval suspectée (référence britannique)</small></p><ul><li>Avis du chirurgien du rachis sans délai, patient à jeun.</li></ul><p class="d">Résidu &gt; 200 mL : très évocateur<small>Un résidu plus faible n’élimine pas le diagnostic. Sonder si &gt; 600 mL.</small></p></div>
+<div class="c"><h3 id="lombalgie-aigue-b4">Infection du rachis</h3><ul><li>Rachialgie récente avec fièvre, CRP élevée ou bactériémie. Toxicomanie IV, geste rachidien récent.</li><li>NFS, CRP.</li></ul><p class="d">2 paires d’hémocultures<small>avant tout antibiotique</small></p><ul><li>IRM sans puis avec gadolinium.</li><li>Antibiotique après les prélèvements, dont la biopsie. Ne pas attendre la biopsie en cas de signes de gravité.</li><li>Radiculalgie ou déficit : avis chirurgical urgent.</li></ul></div>
+<div class="c"><h3 id="lombalgie-aigue-b5">Cause vasculaire ou viscérale</h3><ul><li>Anévrisme de l’aorte : y penser devant un terrain vasculaire, un malaise, une hypotension ou une masse battante.</li><li>Échographie au lit sans attendre. Angioscanner si le patient est stable. Chirurgien vasculaire et déchocage s’il est instable.</li><li>Penser aussi à la colique néphrétique, la pyélonéphrite, la pancréatite et la grossesse extra-utérine.</li></ul></div>
+</div></section>
+<div class="a"></div>
+<section id="lombalgie-aigue-imagerie" style="background:var(--ora)"><h2 id="lombalgie-aigue-b6">Y a-t-il des drapeaux rouges ?</h2>
+<p>Début avant 20 ans ou après 55 ans. Traumatisme important. Cancer, perte de poids, altération de l’état général. Fièvre. Corticothérapie prolongée, toxicomanie IV. Douleur non mécanique, nocturne, qui s’aggrave. Douleur thoracique. Déformation importante. Signe neurologique étendu. <b>C’est surtout leur association qui alerte.</b></p>
+<div class="g u">
+<div class="c" style="background:var(--blu)"><h3 id="lombalgie-aigue-b7">Oui</h3><p>Imagerie et biologie selon la cause suspectée.</p><ul><li>Infection, cancer, compression : IRM.</li><li>Fracture : scanner.</li></ul></div>
+<div class="c" style="background:var(--gre)"><h3 id="lombalgie-aigue-b8">Non : lombalgie commune</h3><p class="d">Pas d’imagerie</p><p>L’expliquer au patient. Pas de radiographie « pour rassurer ».</p></div>
+</div></section>
+<div class="a"></div>
+<section id="lombalgie-aigue-antalgie" style="background:var(--ros)"><h2 id="lombalgie-aigue-b9">Soulager une lombalgie commune</h2>
+<div class="g u">
+<div class="c"><h3 id="lombalgie-aigue-b10">AINS, en l’absence de contre-indication</h3><p class="d">Ibuprofène 200 à 400 mg par prise<small>toutes les 6 h au moins, maximum 1 200 mg/j, durée la plus courte possible</small></p><p>Contre-indiqué : ulcère évolutif, saignement digestif sous AINS, allergie ou asthme aux AINS, insuffisance rénale, hépatique ou cardiaque sévère, lupus, grossesse dès 24 SA (à éviter avant). Prudence : sujet âgé, anticoagulant, diurétique, IEC ou sartan.</p></div>
+<div class="c"><h3 id="lombalgie-aigue-b11">Paracétamol</h3><p class="d">1 g par prise, maximum 3 g/j<small>4 h au moins entre les prises, 60 mg/kg/j au plus, dose à réduire si poids &lt; 50 kg</small></p><p>Efficacité modeste. Utile surtout si les AINS sont contre-indiqués. Contre-indiqué en cas d’insuffisance hépatique sévère.</p></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="lombalgie-aigue-b12">Douleur sévère malgré tout</h3><p>Opioïde en seconde intention seulement, jamais d’emblée.</p><p class="d">Morphine IV : bolus de 2 mg si &lt; 60 kg, 3 mg si ≥ 60 kg<small>toutes les 5 à 7 min, en titration sous surveillance</small></p><p>À la sortie : opioïde faible, durée la plus courte possible, <b>14 jours au maximum</b>.</p></div>
+<div class="c" style="margin-top:10px"><h3 id="lombalgie-aigue-b13">À ne pas prescrire en routine</h3><p>Myorelaxants, benzodiazépines, gabapentinoïdes, antidépresseurs, patch de lidocaïne. Corticoïdes : intérêt non établi.</p></div></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="lombalgie-aigue-b14">Sortie ou hospitalisation ?</h2>
+<div class="g u">
+<div class="c" style="background:var(--gre)"><h3 id="lombalgie-aigue-b15">Sortie si</h3><ul><li>Aucune urgence, douleur contrôlée, marche possible.</li><li><b>Rester actif, pas de repos au lit.</b> Chaleur locale.</li><li>Rassurer : l’évolution est le plus souvent favorable.</li><li>Médecin traitant <b>à 2 à 4 semaines</b>, plus tôt si aggravation.</li></ul></div>
+<div class="c" style="background:var(--blu)"><h3 id="lombalgie-aigue-b16">Hospitalisation ou avis si</h3><ul><li>Une des trois urgences est suspectée.</li><li>Sciatique hyperalgique, résistante aux opioïdes forts.</li><li>Retour à domicile impossible.</li></ul></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="lombalgie-aigue-b17">Revenir immédiatement si</h3><p>Difficulté à uriner ou fuites, perte de sensibilité entre les jambes, faiblesse d’une jambe, fièvre, malaise.</p></div></section>
+<div class="a"></div>
+<section id="lombalgie-aigue-ordonnance" style="background:var(--bg)"><h2 id="lombalgie-aigue-b18">Ordonnance type de sortie, adulte</h2>
+<p><b class="v">À valider</b> À adapter au patient : poids, âge, fonction rénale, allergies, traitements en cours.</p>
+<div class="c"><ol style="margin:0;padding-left:20px"><li><b>Ibuprofène 400 mg, comprimé</b><br>1 comprimé 3 fois par jour, au cours des repas, 6 h au moins entre les prises. Maximum 1 200 mg/j. Pendant 5 jours, à arrêter plus tôt si la douleur cède.</li><li><b>Paracétamol 1 g, comprimé</b><br>1 comprimé si besoin, jusqu’à 3 fois par jour, 4 h au moins entre les prises. Maximum 3 g/j. Pendant 5 jours.</li></ol></div>
+<div class="g u"><div class="c" style="background:var(--ros)"><h3 id="lombalgie-aigue-b19">Avant de signer</h3><ul><li>Contre-indications des AINS vérifiées (bloc antalgie), grossesse comprise.</li><li>AINS impossible : paracétamol seul.</li><li>Un seul AINS à la fois, automédication comprise.</li></ul></div><div class="c" style="background:var(--blu)"><h3 id="lombalgie-aigue-b20">Selon le patient</h3><ul><li>65 ans ou plus, antécédent d’ulcère, antiagrégant, anticoagulant ou corticoïde : réévaluer l’AINS. S’il est maintenu : <b>Ésoméprazole 20 mg, 1 comprimé par jour, à arrêter en même temps que l’AINS</b>.</li><li>Sous clopidogrel : association avec l’ésoméprazole déconseillée. Éviter l’AINS, ou choisir un autre IPP.</li><li>Moins de 50 kg : réduire le paracétamol, 60 mg/kg/j au plus.</li><li>Opioïde faible : seulement si échec, sur <b>ordonnance sécurisée</b> à part pour le tramadol et la codéine, en toutes lettres, 14 jours au maximum.</li></ul></div></div></section>
+<footer><p><b>Sources de la fiche :</b> <a href="https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune">HAS, lombalgie commune 2019</a>, <a href="https://academic.oup.com/painmedicine/advance-article/doi/10.1093/pm/pnag110/8780880">recommandation américaine 2026 (Pain Medicine)</a>, <a href="https://www.has-sante.fr/upload/docs/application/pdf/2022-03/traitement_antalgique_opioide_de_la_douleur_aigue_chez_les_patients_sans_consommation_dopioides_en_cours_-_fiche.pdf">HAS, opioïdes 2022</a>, <a href="https://spinal.co.uk/wp-content/uploads/2023/08/National-Suspected-Cauda-Equina-Pathway-February-2023-FINAL-V1-1.pdf">GIRFT, queue de cheval 2023</a>, <a href="https://www.chu-clermontferrand.fr/sites/default/files/media/2024-12/SPONDYLODISCITES%202023.pdf">infections disco-vertébrales 2023 (CHU de Clermont-Ferrand)</a>, <a href="http://www.lecofer.org/item.php?zzabrege=6&amp;zzideid=4&amp;zzoption=cours&amp;zzoptionnum=1">COFER, radiculalgie</a>, ANSM <a href="https://ansm.sante.fr/uploads/2021/03/11/a6497f74fc2f18e8db0022973f9327e1.pdf">AINS</a> et <a href="https://ansm.sante.fr/dossiers-thematiques/le-paracetamol/impression/520">paracétamol</a>.</p><p><b>Sources de l’ordonnance :</b> <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=61000075">notice officielle de l’ibuprofène 400 mg</a>, <a href="https://ansm.sante.fr/actualites/tramadol-et-codeine-les-nouvelles-regles-de-prescription-et-delivrance-entrent-en-vigueur-le-1er-mars-2025">ANSM, ordonnance sécurisée</a>, <a href="https://www.vidal.fr/actualites/29895-inhibiteurs-de-la-pompe-a-protons-ipp-des-supports-pour-les-prescrire-mieux-et-moins.html">IPP et AINS</a>, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=61662050">notice officielle de l’ésoméprazole 20 mg</a>. Paracétamol et opioïdes : sources ci-dessus.</p><p><b>Sans source précise :</b> la conduite devant un anévrisme, le choix de l’imagerie en cas de cancer ou de fracture, les critères de sortie et les consignes de retour.</p><p>Le protocole de ton service prime.</p></footer>
+</div></article>
+<article id="colique-nephretique" data-k="ordonnance colique néphrétique calcul urinaire lithiase CN rein urétéral pyélonéphrite obstructive JJ néphrostomie AINS profenid">
+<header><a class="back" href="#accueil">Toutes les fiches</a><p>Urgences adultes</p><h1>Colique néphrétique</h1><p><b class="v">À valider</b> Fiche pas encore relue.</p></header>
+<nav aria-label="Étapes"><a href="#accueil">Fiches</a><a href="#colique-nephretique-antalgie">Antalgie</a><a href="#colique-nephretique-gravite">Gravité</a><a href="#colique-nephretique-imagerie">Imagerie</a><a href="#colique-nephretique-ordonnance">Ordo</a></nav>
+<div class="m">
+<section style="background:var(--yel)"><h2 id="colique-nephretique-b1">Reconnaître et chercher la gravité</h2>
+<p>Douleur lombaire brutale, irradiant vers l’aine ou les organes génitaux, patient agité. Température, PA, FC, EVA, diurèse.</p>
+<p><b>Terrain à risque :</b> grossesse, rein unique ou transplanté, insuffisance rénale chronique, uropathie connue.</p>
+<p><b>Ne pas conclure trop vite :</b> anévrisme de l’aorte (surtout premier épisode après 60 ans), grossesse extra-utérine, torsion, appendicite, pyélonéphrite. Échographie au lit au moindre doute.</p></section>
+<div class="a"></div>
+<section id="colique-nephretique-antalgie" style="background:var(--ora)"><h2 id="colique-nephretique-b2">Soulager sans attendre l’imagerie</h2>
+<div class="g t">
+<div class="c"><h3 id="colique-nephretique-b3">1. AINS, sauf contre-indication</h3><p class="d">Kétoprofène 100 mg IV en 20 min<small>maximum 300 mg/j, 48 h au plus. Dose réduite chez le sujet âgé.</small></p><p>Contre-indiqué : allergie ou asthme aux AINS, ulcère évolutif, antécédent d’hémorragie digestive, insuffisance rénale, hépatique ou cardiaque sévère, grossesse dès 24 SA (à éviter avant).</p></div>
+<div class="c"><h3 id="colique-nephretique-b4">2. Paracétamol en alternance</h3><p class="d">1 g par prise, maximum 3 g/j<small>4 h au moins entre les prises, 60 mg/kg/j au plus, dose à réduire si poids &lt; 50 kg</small></p><p>Contre-indiqué en cas d’insuffisance hépatique sévère.</p></div>
+<div class="c"><h3 id="colique-nephretique-b5">3. Morphine si échec ou AINS impossible</h3><p class="d">Bolus IV de 2 mg si &lt; 60 kg, 3 mg si ≥ 60 kg<small>toutes les 5 à 7 min, en titration sous surveillance</small></p><p>Lidocaïne IV non recommandée. Boissons selon la soif : l’hyperhydratation n’aide pas à expulser le calcul.</p></div>
+</div></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="colique-nephretique-b6">Bilan</h2><p>Bandelette urinaire, ECBU, créatinine, ionogramme, NFS, CRP. βhCG chez la femme en âge de procréer. Hémocultures si fièvre. TP et TCA si un geste est probable.</p></section>
+<div class="a"></div>
+<section id="colique-nephretique-gravite" style="background:var(--ora)"><h2 id="colique-nephretique-b7">La colique est-elle compliquée ?</h2>
+<p>Un seul critère suffit : <b>urologue et imagerie en urgence</b>.</p>
+<div class="g t">
+<div class="c" style="background:var(--ros)"><h3 id="colique-nephretique-b8">Fièvre ou sepsis</h3><ul><li>ECBU et hémocultures, puis antibiotique sans attendre.</li></ul><p class="d">Céfotaxime 2 g × 3/j ou ceftriaxone 2 g/j IV<small>Doses de l’homme en sepsis. Femme : céfotaxime 100 mg/kg/j ou ceftriaxone 35 mg/kg/j.</small></p><p class="d">+ amikacine 30 mg/kg IV en 30 min<small>si choc septique, et chez l’homme dès le sepsis</small></p><ul><li>Choc et risque de bactérie résistante (BLSE) : carbapénème à la place de la céphalosporine.</li><li><b>Drainage en urgence</b>, prélever les urines pyéliques. Le calcul se traite plus tard.</li></ul></div>
+<div class="c" style="background:var(--ros)"><h3 id="colique-nephretique-b9">Anurie ou insuffisance rénale aiguë</h3><ul><li>Rein unique ou calculs bilatéraux.</li><li>Diurèse &lt; 500 mL/24 h.</li><li>Kaliémie et ECG.</li><li>Arrêt des AINS.</li><li><b>Drainage en urgence.</b></li></ul></div>
+<div class="c" style="background:var(--ros)"><h3 id="colique-nephretique-b10">Hyperalgique</h3><ul><li>Douleur qui résiste aux AINS et à la morphine titrée.</li><li>Rediscuter le diagnostic.</li><li><b>Drainage</b> après avis de l’urologue.</li></ul></div>
+</div><p style="margin-top:12px">Drainage : sonde JJ ou néphrostomie, d’efficacité équivalente.</p></section>
+<div class="a"></div>
+<section id="colique-nephretique-imagerie" style="background:var(--ora)"><h2 id="colique-nephretique-b11">Quelle imagerie ?</h2>
+<div class="g t">
+<div class="c" style="background:var(--ros)"><h3 id="colique-nephretique-b12">En urgence</h3><p>Forme compliquée, terrain à risque ou doute diagnostique.</p><p class="d">Scanner sans injection</p><p>Injecter s’il ne permet pas de conclure.</p></div>
+<div class="c" style="background:var(--gre)"><h3 id="colique-nephretique-b13">Colique simple</h3><p class="d">Entre la 12<sup>e</sup> et la 48<sup>e</sup> heure<small>après le début des symptômes, scanner sans injection faible dose</small></p><p>À défaut, échographie et radiographie de l’abdomen sans préparation.</p></div>
+<div class="c" style="background:var(--blu)"><h3 id="colique-nephretique-b14">Grossesse</h3><p class="d">Échographie d’abord</p><p>IRM en deuxième intention, scanner en troisième. Avis obstétrical. Paracétamol ou morphine, pas d’AINS.</p></div>
+</div></section>
+<div class="a"></div>
+<section style="background:var(--in)"><h2 id="colique-nephretique-b15">Sortie ou hospitalisation ?</h2>
+<div class="g u">
+<div class="c" style="background:var(--gre)"><h3 id="colique-nephretique-b16">Sortie si</h3><ul><li>Pas de douleur, a uriné, s’alimente.</li><li><b>Au moins 4 h après la dernière morphine.</b></li><li>Ordonnance d’AINS par voie orale, 7 jours au maximum, et paracétamol.</li><li>Filtrer les urines et garder le calcul.</li><li>Médecin traitant <b>entre J3 et J7</b>, avec l’imagerie.</li></ul></div>
+<div class="c" style="background:var(--blu)"><h3 id="colique-nephretique-b17">Hospitalisation si</h3><ul><li>Forme compliquée : urologie.</li><li>Grossesse : obstétrique.</li><li>Doute diagnostique, douleur mal soulagée ou isolement : UHCD.</li></ul></div>
+</div>
+<div class="c" style="margin-top:10px"><h3 id="colique-nephretique-b18">Aider l’expulsion, en option</h3><p class="d">Tamsulosine 0,4 mg/j<small>calcul urétéral unique de 5 à 10 mm, colique simple, hors AMM, environ 3 semaines</small></p><p>Prévenir du risque d’hypotension orthostatique. Pas en cas d’infection, de douleur réfractaire ou d’insuffisance rénale.</p><p>Expulsion spontanée : 98 % jusqu’à 3 mm, 81 % à 4 mm, 65 % à 5 mm, 33 % à 6 mm, 9 % au-delà.</p></div>
+<div class="c" style="margin-top:10px"><h3 id="colique-nephretique-b19">Revenir immédiatement si</h3><p>Fièvre &gt; 38 °C, absence d’urines, urines rouges, vomissements, douleur qui revient ou change.</p></div></section>
+<div class="a"></div>
+<section id="colique-nephretique-ordonnance" style="background:var(--bg)"><h2 id="colique-nephretique-b20">Ordonnance type de sortie, adulte</h2>
+<p><b class="v">À valider</b> À adapter au patient : poids, âge, fonction rénale, allergies, traitements en cours.</p>
+<div class="c"><ol style="margin:0;padding-left:20px"><li><b>Kétoprofène LP 100 mg, comprimé</b><br>1 comprimé matin et soir, au cours des repas. Maximum 200 mg/j. Pendant 7 jours au maximum, à arrêter plus tôt si la douleur cède.</li><li><b>Paracétamol 1 g, comprimé</b><br>1 comprimé si besoin, jusqu’à 3 fois par jour, 4 h au moins entre les prises. Maximum 3 g/j. Pendant 5 jours.</li></ol></div>
+<div class="g u"><div class="c" style="background:var(--ros)"><h3 id="colique-nephretique-b21">Avant de signer</h3><ul><li><b>Kétoprofène IV reçu aux urgences :</b> le compter dans le maximum de 200 mg/j. Après 100 mg IV, un seul comprimé le premier jour.</li><li>Contre-indiqué : allergie ou asthme aux AINS, ulcère actuel ou passé, antécédent d’hémorragie ou de perforation digestive, saignement en cours, insuffisance rénale, hépatique ou cardiaque sévère. Grossesse : pas d’AINS.</li><li>Déconseillé avec un anticoagulant, le lithium ou le méthotrexate.</li><li>AINS impossible : paracétamol seul.</li><li>Un seul AINS à la fois, automédication comprise.</li></ul></div><div class="c" style="background:var(--blu)"><h3 id="colique-nephretique-b22">Selon le patient</h3><ul><li>65 ans ou plus, antiagrégant ou corticoïde : réévaluer l’AINS et réduire la dose chez le sujet âgé. S’il est maintenu : <b>Ésoméprazole 20 mg, 1 comprimé par jour, à arrêter en même temps que l’AINS</b>.</li><li>Sous clopidogrel : association avec l’ésoméprazole déconseillée. Éviter l’AINS, ou choisir un autre IPP.</li><li>Moins de 50 kg : réduire le paracétamol, 60 mg/kg/j au plus.</li><li>Calcul urétéral de 5 à 10 mm, en option : tamsulosine 0,4 mg, 1 gélule par jour pendant 3 semaines, en notant « hors AMM ».</li></ul></div></div></section>
+<footer><p><b>Sources de la fiche :</b> <a href="https://www.urofrance.org/wp-content/uploads/2022/11/20221114_Reco-CLAFU_argumentaire_FINALE.pdf">AFU, comité lithiase 2022</a>, <a href="https://d56bochluxqnz.cloudfront.net/documents/pocket-guidelines/EAU-Pocket-on-Urolithiasis-2026.pdf">EAU 2026</a>, <a href="https://www.urofrance.org/recommandation/actualisation-2008-de-la-8e-conference-de-consensus-de-la-societe-francophone-durgences-medicales-de-1999-prise-en-charge-des-coliques-nephretiques-de-ladulte-dans-les-services-daccueil-et-d/">SFMU, actualisation 2008</a>, <a href="https://www.urofrance.org/wp-content/uploads/2024/04/265-Lithiase-urinaire-%E2%80%94-LiSA.pdf">fiche LiSA 2024</a>, SPILF 2026 <a href="https://recospilf.infectiologie.com/pathologie/urinaires/pyelonephrite-aigue/">femme</a> et <a href="https://www.infectiologie.com/UserFiles/File/spilf/recos/ium-reco-spilf-2026.pdf">homme</a>, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=62719935">notice officielle du kétoprofène IV</a>, <a href="https://www.has-sante.fr/upload/docs/application/pdf/2022-03/traitement_antalgique_opioide_de_la_douleur_aigue_chez_les_patients_sans_consommation_dopioides_en_cours_-_fiche.pdf">HAS, opioïdes 2022</a>, <a href="https://ansm.sante.fr/dossiers-thematiques/le-paracetamol/impression/520">ANSM, paracétamol</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10960745/">étude sur la durée de la tamsulosine</a>.</p>
+<p><b>Délai d’imagerie :</b> <a href="https://www.vidal.fr/recommandations/1836/colique_nephretique/prise_en_charge">VIDAL Recos 2019</a> et SFMU 2008.</p><p><b>Sources de l’ordonnance :</b> SFMU 2008, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=63586338">notice officielle du kétoprofène LP 100 mg</a>, <a href="https://www.vidal.fr/actualites/29895-inhibiteurs-de-la-pompe-a-protons-ipp-des-supports-pour-les-prescrire-mieux-et-moins.html">IPP et AINS</a>, <a href="https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=61662050">notice officielle de l’ésoméprazole 20 mg</a>. Paracétamol et tamsulosine : sources ci-dessus.</p><p><b>Hors notice :</b> la colique néphrétique figure dans les indications du kétoprofène IV, pas dans celles du comprimé.</p><p><b>Sans source précise :</b> la dose du premier jour après kétoprofène IV, les signes cliniques, la liste des diagnostics à éliminer, l’échographie au lit, les βhCG, l’ECG et le risque d’hypotension sous tamsulosine.</p><p>Le protocole de ton service prime.</p></footer>
+</div></article>
+
+<script>{
+const $=i=>document.getElementById(i),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u00a0\u202f]/g,' ').replace(/’/g,"'").toLowerCase();
+const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';'),arts=[...document.querySelectorAll('article')],home=$('accueil'),q=$('q');
+document.documentElement.classList.add('js');
+// index : chaque bloc = un titre et le texte qui le suit
+const idx=arts.map(a=>({id:a.id,all:norm(a.querySelector('h1').textContent+' '+a.dataset.k+' '+a.querySelector('.m').textContent),
+ blocs:[...a.querySelectorAll('.m h2,.m h3')].map(h=>{let t=[],e=h;while((e=e.nextElementSibling)&&!/^H[23]$/.test(e.tagName)&&!e.querySelector('h3'))t.push([...e.querySelectorAll('li,small')].length?e.innerHTML.replace(/<(li|small)/g,' <$1').replace(/<[^>]+>/g,''):e.textContent);
+  const d=document.createElement('textarea');d.innerHTML=t.join(' ');return{id:h.id,h:h.textContent,t:d.value.replace(/\s+/g,' ').trim()}})}));
+// extrait autour du premier mot trouvé ; norm() garde une lettre par lettre sur du texte NFC
+const cut=(t,w)=>{const p=norm(t).indexOf(w);if(p<0)return esc(t.slice(0,90))+(t.length>90?'…':'');const a=p<35?0:t.lastIndexOf(' ',p-25)+1,b=Math.min(t.length,p+w.length+65);
+ return(a?'…':'')+esc(t.slice(a,p))+'<mark>'+esc(t.slice(p,p+w.length))+'</mark>'+esc(t.slice(p+w.length,b))+(b<t.length?'…':'')};
+function find(){const v=norm(q.value).trim(),ws=v.split(/\s+/).filter(Boolean);let n=0;
+ for(const li of $('l').children){const f=idx.find(x=>x.id===li.dataset.f),ok=ws.every(w=>f.all.includes(w));li.hidden=!ok;n+=ok;
+  li.lastElementChild.innerHTML=ok&&v.length>1?f.blocs.filter(b=>ws.every(w=>norm(b.h+' '+b.t).includes(w))).slice(0,5).map(b=>`<a href="#${b.id}"><b>${esc(b.h)}</b>${cut(b.t,ws.find(w=>norm(b.t).includes(w))||'\0')}</a>`).join(''):''}
+ $('n').textContent=v?(n?n+(n>1?' fiches trouvées':' fiche trouvée'):'Aucune fiche ne contient « '+q.value.trim()+' ».'):n+' fiches';
+ try{sessionStorage.setItem('fiches-q',q.value)}catch{}}
+let pos=0;
+function go(){const h=location.hash.slice(1),t=h&&$(h),a=t&&t.closest('article');if(!home.hidden)pos=scrollY;
+ for(const x of arts)x.classList.toggle('on',x===a);home.hidden=!!a;document.title=a?a.querySelector('h1').textContent:'Fiches urgences';
+ if(a)t===a?scrollTo(0,0):t.scrollIntoView();else scrollTo(0,pos)}
+q.addEventListener('input',find);addEventListener('hashchange',go);
+try{q.value=sessionStorage.getItem('fiches-q')||''}catch{}
+find();go()}</script><script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(function(){})</script></body></html>
